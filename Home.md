@@ -1,0 +1,1 @@
+* Add high res outline maps of earth, example from https://bost.ocks.org/mike/map/step-3.html
